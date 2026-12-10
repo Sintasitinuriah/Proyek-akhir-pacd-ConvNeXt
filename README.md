@@ -1,7 +1,7 @@
 # Proyek Akhir APCD — Analisis Tahapan Prapemrosesan Citra Digital untuk Klasifikasi Penyakit Daun Kentang pada Data Imbalanced
 
 **Nama:** Sinta Siti Nuriah  
-**NIM:** 25/5775177/PPA/07274  
+**NIM:** 25/575177/PPA/07274  
 **Program Studi:** Magister Ilmu Komputer, Departemen Ilmu Komputer dan Elektronika, FMIPA Universitas Gadjah Mada  
 **Mata Kuliah:** Analisis dan Pengolahan Citra Digital (APCD) 
 **Link Youtube:** https://youtu.be/gVosCUdvZiA 
